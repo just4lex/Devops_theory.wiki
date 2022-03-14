@@ -67,3 +67,38 @@ while(условие){
 |NR|Retrieves total count of processed records.|считает строки в процессе работы программы|
 |FNR|The record which is processed.|Считает строки в процессе обработки одного файла|
 |IGNORECASE|To ignore the character case.||
+
+sed
+---
+
+**Замены:**
+
+`$sed 's/unix/linux/' geekfile.txt` - заменяем в файле unix на linux. По умолчанию sed заменит только первое совпадение на строке
+
+`$sed 's/unix/linux/2' geekfile.txt` - заменяем каждое второе совпадение на строке
+
+`$sed 's/unix/linux/g' geekfile.txt` - заменяем все совпадения в файле (g - global)
+
+`echo "Welcome To The Geek Stuff" | sed 's/\(\b[A-Z]\)/\(\1\)/g'` - используем regex и закрываем в скобках каждый первый символ слова и получаем `(W)elcome (T)o (T)he (G)eek (S)tuff`
+
+`$sed '3 s/unix/linux/' geekfile.txt` - меняем слова только на третьей строке (отсчет с 1)
+
+**Работа со строками:**
+
+`$sed 's/unix/linux/p' geekfile.txt` - выводим еще раз (дубликат) строку, в которой произошли изменения
+
+`$sed -n 's/unix/linux/p' geekfile.txt` - выводим только те строки, в которых произошли изменения
+
+`$ sed '5d' filename.txt` - удалить 5ую строку
+
+`$ sed '$d' filename.txt` - удалить последнюю строку
+
+`$ sed '3,6d' filename.txt` - удалить строки с 3-ей по 6-ую
+
+`$ sed '/pattern/d' filename.txt` - удалить строку, удовлетворяющую условию
+
+`[root@rhel7 ~]# sed G a.txt  ` - вставить пустую строку после каждой строки
+
+`[root@rhel7 ~]# sed '/^$/d;G' a.txt` - удалить все пустые строки, а затем вставить пустую строку после каждой строки
+
+`[root@rhel7 ~]# sed '/love/G' a.txt` - вставить пустую строку после каждой строки, в которой есть любовь

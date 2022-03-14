@@ -11,7 +11,7 @@ Linux
 
 Сети
 ===
-- [https://github.com/just4lex/Devops_theory/wiki/OSI](OSI)
+- [OSI](https://github.com/just4lex/Devops_theory/wiki/OSI)
 - ARP
 - TCP
     - TCP vs UDP

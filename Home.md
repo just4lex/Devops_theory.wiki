@@ -22,6 +22,8 @@ Linux
 - NTP
 - FTP
 - SSL/TLS
+- Spanning Tree
+- Динамическая маршрутизация
 - Шо такое и как настроить:
     - Reverse proxy
     - Forward proxy

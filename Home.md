@@ -1,4 +1,4 @@
-Linux
+[Linux](https://github.com/just4lex/Devops_theory/wiki/Linux)
 ===
 - Bash
 - Сети

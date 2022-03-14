@@ -1,6 +1,6 @@
 [Linux](https://github.com/just4lex/Devops_theory/wiki/Linux)
 ===
-- Bash
+- [Bash Utils](https://github.com/just4lex/Devops_theory/wiki/Bash-utils)
 - Сети
 - Файловая система
 - Процессы
@@ -8,7 +8,6 @@
 - Производительность
     - nmon, iostat, sar, vmstat
 - systemd
-- awk, sed
 
 Сети
 ===

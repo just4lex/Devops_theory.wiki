@@ -1,4 +1,4 @@
-[Linux](https://github.com/just4lex/Devops_theory/wiki/Linux)
+Linux
 ===
 - [Bash Utils](https://github.com/just4lex/Devops_theory/wiki/Bash-utils)
 - Сети

@@ -1,6 +1,8 @@
 Linux
 ===
-- [Bash Utils](https://github.com/just4lex/Devops_theory/wiki/Bash-utils)
+[Bash Utils](https://github.com/just4lex/Devops_theory/wiki/Bash-utils)
+---
+
 - Сети
 - Файловая система
 - Процессы

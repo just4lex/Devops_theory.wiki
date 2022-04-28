@@ -49,7 +49,7 @@ DevOps
     - Логи
         - Elastic Stack
 - [Контейнеризация и Docker](https://github.com/just4lex/Devops_theory/wiki/Docker-intro)
-- Dockerfile
+- [Dockerfile](https://github.com/just4lex/Devops_theory/wiki/Dockerfile)
 
 - Управление конфигурацией
     - Ansible!

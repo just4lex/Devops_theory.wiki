@@ -35,9 +35,7 @@ Python
 
 DevOps
 ===
-- CI/CD
-    - [Gitlab CI](https://github.com/just4lex/Devops_theory/wiki/Gitlab-CI)
-    - Jenkins
+- [Gitlab CI](https://github.com/just4lex/Devops_theory/wiki/Gitlab-CI)
 - Monitor
     - Инфраструктуры
         - Общие подходы

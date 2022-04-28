@@ -38,9 +38,6 @@ DevOps
 - CI/CD
     - [Gitlab CI](https://github.com/just4lex/Devops_theory/wiki/Gitlab-CI)
     - Jenkins
-- Cloud
-    - AWS
-    - Yandex Cloud
 - Monitor
     - Инфраструктуры
         - Общие подходы
@@ -51,15 +48,9 @@ DevOps
         - New Relic
     - Логи
         - Elastic Stack
-- Контейнеризация
-    - Отличие от виртуализации
-    - Docker
-        - Как реализовано
-            - Слои
-            - Хабы
-            - Ядро Linux
-        - Почему популярно
-    - Аналоги Docker
+- [Контейнеризация и Docker](https://github.com/just4lex/Devops_theory/wiki/Docker-intro)
+- Dockerfile
+
 - Управление конфигурацией
     - Ansible!
 - Оркестрация
